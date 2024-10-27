@@ -1,4 +1,4 @@
-UI elements in ethera are treated as normal entities in game scenes.
+UI elements in ethera are treated as normal entities in game scenes.  
 For basic ui elements, you can use the pre built ui classes.  
 Lets take a look on how that would look like:  
 ```kotlin
