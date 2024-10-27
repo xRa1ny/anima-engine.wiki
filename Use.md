@@ -1,5 +1,3 @@
-How to use ethera
----
 Here you will learn how to use ethera to develop your game.  
 We will cover the fundamentals of the ethera core and how you can implement your own rendering system, logic system, etc.
 
